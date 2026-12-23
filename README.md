@@ -59,6 +59,9 @@ Los datos no se incluyen en el repositorio.
 
 DeBERTa se evaluó solo en la primera partición por el coste de GPU (unas 2 horas por entrenamiento).
 
+**Resultado en Kaggle:** 1.0075 (*public score*, con datos ocultos). Coincide con la validación
+propia (1.0088), señal de que la evaluación era fiable.
+
 ### Por qué falló el primer intento
 
 El primer DeBERTa quedó por detrás de un modelo que solo mira longitud y formato.
