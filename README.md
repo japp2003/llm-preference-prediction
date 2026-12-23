@@ -11,7 +11,6 @@ La métrica es *log loss* (cuanto más baja, mejor).
 - [x] Análisis de sesgos (longitud, posición)
 - [x] Modelo base (longitud y formato, TF-IDF)
 - [x] Modelo de lenguaje ajustado (DeBERTa-v3)
-- [ ] Combinación de modelos
 
 ## Cómo reproducirlo
 
@@ -101,3 +100,9 @@ Las tablas 1 y 2 usan datos y modelos distintos: solo se pueden comparar filas d
 - **Empate:** es más frecuente cuando las dos respuestas tienen un tamaño parecido.
 
 Son asociaciones: no demuestran que la longitud sea la causa de la preferencia.
+
+## Posibles mejoras
+
+- **Combinar modelos:** promediar DeBERTa con el modelo base, que se fija en señales distintas.
+- **Usar un modelo más grande**, con más horas de GPU.
+- **Evaluar DeBERTa en las 5 particiones**, para medir cuánto varía su resultado.
